@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة eventsourcing_sqlalchemy للغة APL
 
 مكتبة eventsourcing_sqlalchemy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `eventsourcing_sqlalchemy`.
